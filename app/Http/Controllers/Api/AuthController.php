@@ -31,7 +31,6 @@ class AuthController extends Controller
         ], 201);
     }
 
-    // 🔹 تسجيل الدخول
     public function login(Request $request)
     {
         $request->validate([
@@ -53,7 +52,6 @@ class AuthController extends Controller
         ]);
     }
 
-    // 🔹 تسجيل الخروج
     public function logout(Request $request)
     {
         $request->user()->tokens()->delete();
